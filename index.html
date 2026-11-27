@@ -595,7 +595,7 @@
         <button onclick="renderAdminTab(1)" class="admin-tab-btn active px-4 py-2 bg-blue-600 text-white font-bold rounded-xl text-xs sm:text-sm transition">Babak 1 (Timeline)</button>
         <button onclick="renderAdminTab(2)" class="admin-tab-btn px-4 py-2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold rounded-xl text-xs sm:text-sm transition">Babak 2 (Gagasan)</button>
         <button onclick="renderAdminTab(3)" class="admin-tab-btn px-4 py-2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold rounded-xl text-xs sm:text-sm transition">Babak 3 (Kotak Misteri)</button>
-        <button onclick="renderAdminTab(4)" class="admin-tab-btn px-4 py-2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold rounded-xl text-xs sm:text-sm transition">Babak 4 (Drag & Drop HOTS)</button>
+        <button onclick="renderAdminTab(4)" class="admin-tab-btn px-4 py-2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold rounded-xl text-xs sm:text-sm transition">Babak 4 (Drag & Drop)</button>
         <button onclick="renderAdminTab(5)" class="admin-tab-btn px-4 py-2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold rounded-xl text-xs sm:text-sm transition">Babak 5 (Esai)</button>
       </div>
 
@@ -2808,7 +2808,7 @@
             </div>`;
         });
       } else if (tab === 4) {
-        container.innerHTML = `<h3 class="font-extrabold text-slate-900 text-base mb-4">Bank Soal & Kunci Babak 4 (Drag & Drop HOTS)</h3>`;
+        container.innerHTML = `<h3 class="font-extrabold text-slate-900 text-base mb-4">Bank Soal & Kunci Babak 4 (Drag & Drop)</h3>`;
         isianQuestions.forEach((q, i) => {
           container.innerHTML += `
             <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl text-xs sm:text-sm space-y-1">
